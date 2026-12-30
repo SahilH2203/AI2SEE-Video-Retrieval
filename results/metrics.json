@@ -1,0 +1,32 @@
+{
+  "model": "openai/clip-vit-base-patch16",
+  "revision": "57c216476eefef5ab752ec549e440a49ae4ae5f3",
+  "device": "NVIDIA GeForce RTX 3050 Laptop GPU",
+  "batch": 8,
+  "fps": 4,
+  "frames_processed": 480,
+  "per_video": {
+    "V1": 240,
+    "V2": 240
+  },
+  "index_bytes": 19809881,
+  "components_bytes": {
+    "vectors.npy": 983168,
+    "frames.json": 31316,
+    "model.json": 119,
+    "previews.bin": 18795278
+  },
+  "model_setup_s": 259.96418950000225,
+  "indexing_s": 41.961382699999376,
+  "total_s": 301.92557240000315,
+  "search_device": "NVIDIA GeForce RTX 3050 Laptop GPU",
+  "warm_ms": [
+    9.268200003134552,
+    5.964200005109888,
+    10.093600001710001,
+    5.708600001526065,
+    46.38399999385001
+  ],
+  "warm_mean_ms": 15.483720001066104,
+  "warm_median_ms": 9.268200003134552
+}

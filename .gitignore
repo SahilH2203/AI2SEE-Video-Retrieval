@@ -1,0 +1,13 @@
+videos/
+index/
+*.mp4
+*.MP4
+*.npy
+*.env*
+__pycache__/
+.ipynb_checkpoints/
+demo*/
+.venv/
+experiments/results/
+*.zip
+.vscode/

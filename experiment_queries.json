@@ -1,0 +1,18 @@
+[
+    {
+        "id": "E01",
+        "text": "Show a pedestrian walking left across the foreground after the bus and bicycle are gone."
+    },
+    {
+        "id": "E02",
+        "text": "A pedestrian walking across the foreground."
+    },
+    {
+        "id": "E03",
+        "text": "A pedestrian walking right across the foreground."
+    },
+    {
+        "id": "E04",
+        "text": "A pedestrian walking across the foreground before the bus and bicycle appear."
+    }
+]

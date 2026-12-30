@@ -1,0 +1,30 @@
+[
+  {
+    "id": "E01",
+    "status": "FOUND",
+    "video_id": "V2",
+    "time_s": 56.0,
+    "score": 0.2384328991174698
+  },
+  {
+    "id": "E02",
+    "status": "FOUND",
+    "video_id": "V2",
+    "time_s": 54.766667,
+    "score": 0.25287601351737976
+  },
+  {
+    "id": "E03",
+    "status": "FOUND",
+    "video_id": "V2",
+    "time_s": 54.766667,
+    "score": 0.2608940899372101
+  },
+  {
+    "id": "E04",
+    "status": "FOUND",
+    "video_id": "V2",
+    "time_s": 56.0,
+    "score": 0.2539900541305542
+  }
+]

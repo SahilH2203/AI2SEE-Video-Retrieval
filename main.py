@@ -1,4 +1,5 @@
 import argparse
+from views import MODES, views, score_views
 import json
 import os
 from pathlib import Path
@@ -67,6 +68,8 @@ def build(args):
     batch = args.batch or (16 if enc.device == "cuda" else 4)
     if batch < 1:
         raise ValueError("Invalid batch size")
+    multi = getattr(args, "multi", False)
+    nviews = 8 if multi else 1
     ready = perf_counter()
     rows, vectors, pending, counts = [], [], [], {}
     # Pack previews into one file so search needs no access to source clips.
@@ -78,22 +81,29 @@ def build(args):
                 preview = ImageOps.contain(im, (480, 270))
                 preview.save(previews, format="JPEG", quality=88)
                 rows.append([p.stem, t, offset, previews.tell() - offset])
-                pending.append(im)
-                if len(pending) == batch:
-                    vectors.append(enc.encode(images=pending))
-                    pending.clear()
+                for view in (views(im) if multi else (im,)):
+                    pending.append(view)
+                    if len(pending) == batch:
+                        vectors.append(enc.encode(images=pending))
+                        pending.clear()
             counts[p.stem] = len(rows) - before
             if not counts[p.stem]:
                 raise ValueError(f"No frames in {p}")
             print(p.stem, counts[p.stem], "samples", flush=True)
         if pending:
             vectors.append(enc.encode(images=pending))
-    np.save(out / "vectors.npy", np.concatenate(vectors))
+    array = np.concatenate(vectors)
+    if len(array) != len(rows)*nviews:
+        raise ValueError("Frame and view counts differ")
+    if multi:
+        array = array.reshape(len(rows), nviews, -1)
+    np.save(out / "vectors.npy", array)
     save(out / "frames.json", rows)
     save(out / "model.json", dict(model=MODEL, revision=enc.revision, fps=args.fps))
     sizes = {f:(out / f).stat().st_size for f in
              ("vectors.npy", "frames.json", "model.json", "previews.bin")}
     metrics = dict(model=MODEL, revision=enc.revision, device=enc.name, batch=batch,
+                   views_per_frame=nviews, embeddings=len(rows)*nviews,
                    fps=args.fps, frames_processed=len(rows), per_video=counts,
                    index_bytes=sum(sizes.values()), components_bytes=sizes,
                    model_setup_s=ready-start, indexing_s=perf_counter()-ready,
@@ -101,8 +111,8 @@ def build(args):
     save(out / "build_metrics.json", metrics)
     print(metrics)
 
-def rank(q, vector, matrix, rows):
-    scores = matrix @ vector
+def rank(q, vector, matrix, rows, mode="center"):
+    scores = score_views(matrix, vector, mode)
     i = int(scores.argmax())
     video, t = rows[i][:2]
     return i, dict(id=q["id"], status="FOUND", video_id=video,
@@ -137,23 +147,52 @@ def search(args):
     if len(matrix) != len(rows):
         raise ValueError("Index and metadata differ in length")
     enc = Encoder(meta["revision"])
+    mode = getattr(args, "mode", None) or ("center" if matrix.ndim == 2 else "selected")
     def run(q):
-        return rank(q, enc.encode(text=[q["text"]])[0], matrix, rows)
+        v = enc.encode(text=[q["text"]])[0]
+        return rank(q, v, matrix, rows, mode), v
     run(queries[0])
-    times, hits = [], []
+    times, hits, texts = [], [], []
     for q in queries:
         start = perf_counter()
-        hits.append(run(q))
+        hit, v = run(q)
+        hits.append(hit)
+        texts.append(v)
         times.append(1000*(perf_counter()-start))
     save(args.out, [a for _, a in hits])
     dest = args.out.parent / "results"
     dest.mkdir(exist_ok=True)
     sheet(dest / "contact_sheet.jpg", hits, rows, root)
     metrics = read(root / "build_metrics.json")
-    metrics.update(search_device=enc.name, warm_ms=times,
+    metrics.update(mode=mode, search_device=enc.name, warm_ms=times,
                    warm_mean_ms=float(np.mean(times)), warm_median_ms=float(np.median(times)))
     save(dest / "metrics.json", metrics)
     print(metrics)
+    if getattr(args, "baseline", None):
+        compare(args.baseline, args.out.parent, rows, queries, texts, matrix, hits, root)
+
+def compare(old, folder, rows, queries, texts, matrix, hits, root):
+    # Re-score the exact same sampled frames, including both winning frames.
+    before = read(old)
+    if [q["id"] for q in queries] != [a["id"] for a in before]:
+        raise ValueError("Baseline and query IDs must match in order")
+    lookup = {(r[0],round(r[1],6)):i for i,r in enumerate(rows)}
+    pairs, report = [], []
+    for q, v, a, (j,b) in zip(queries, texts, before, hits):
+        i = lookup[(a["video_id"], a["time_s"])]
+        pairs.extend([(i,dict(a,id=str(a["id"])+" before")),
+                      (j,dict(b,id=str(b["id"])+" after"))])
+        item = dict(id=q["id"], changed=i!=j)
+        for mode in MODES:
+            scores = score_views(matrix,v,mode)
+            k = int(scores.argmax())
+            item[mode] = dict(video_id=rows[k][0], time_s=round(rows[k][1],6),
+                              score=float(scores[k]),
+                              old_frame_rank=1+int((scores>scores[i]).sum()),
+                              new_frame_rank=1+int((scores>scores[j]).sum()))
+        report.append(item)
+    save(folder/"comparison.json", report)
+    sheet(folder/"before_after.jpg", pairs, rows, root)
 
 if __name__ == "__main__":
     cli = argparse.ArgumentParser()
@@ -163,10 +202,13 @@ if __name__ == "__main__":
     p.add_argument("--out", type=Path, required=True)
     p.add_argument("--fps", type=float, default=4)
     p.add_argument("--batch", type=int)
+    p.add_argument("--center-only", dest="multi", action="store_false", default=True)
     p.set_defaults(func=build)
     p = sub.add_parser("search")
     for key in ("index", "queries", "out"):
         p.add_argument("--"+key, type=Path, required=True)
+    p.add_argument("--mode", choices=MODES)
+    p.add_argument("--baseline", type=Path, help="Frozen answers for paired comparison")
     p.set_defaults(func=search)
     args = cli.parse_args()
     args.func(args)

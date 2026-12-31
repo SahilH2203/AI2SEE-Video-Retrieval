@@ -1,0 +1,935 @@
+[
+  {
+    "id": "Q01",
+    "support": 0.2639719992876053,
+    "candidates": [
+      {
+        "index": 236,
+        "video_id": "V1",
+        "time_s": 59.0,
+        "score": 0.28506937623023987,
+        "support": 0.2639719992876053,
+        "checks": [
+          {
+            "phrase": "indoor",
+            "archive_gap": 0.021097376942634583,
+            "color_gap": 0.0,
+            "alternative": null
+          }
+        ]
+      },
+      {
+        "index": 177,
+        "video_id": "V1",
+        "time_s": 44.266667,
+        "score": 0.28148069977760315,
+        "support": 0.2606988251209259,
+        "checks": [
+          {
+            "phrase": "indoor",
+            "archive_gap": 0.020781874656677246,
+            "color_gap": 0.0,
+            "alternative": null
+          }
+        ]
+      },
+      {
+        "index": 161,
+        "video_id": "V1",
+        "time_s": 40.266667,
+        "score": 0.28133466839790344,
+        "support": 0.2593480944633484,
+        "checks": [
+          {
+            "phrase": "indoor",
+            "archive_gap": 0.021986573934555054,
+            "color_gap": 0.0,
+            "alternative": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "Q02",
+    "support": 0.2984716594219208,
+    "candidates": [
+      {
+        "index": 315,
+        "video_id": "V2",
+        "time_s": 18.766667,
+        "score": 0.29935958981513977,
+        "support": 0.2984716594219208,
+        "checks": [
+          {
+            "phrase": "large white bus",
+            "archive_gap": 0.0007871687412261963,
+            "color_gap": 0.00044396519660949707,
+            "alternative": "a photo of large gray bus"
+          }
+        ]
+      },
+      {
+        "index": 305,
+        "video_id": "V2",
+        "time_s": 16.266667,
+        "score": 0.2955589294433594,
+        "support": 0.2850525677204132,
+        "checks": [
+          {
+            "phrase": "large white bus",
+            "archive_gap": 0.010506361722946167,
+            "color_gap": 0.004598826169967651,
+            "alternative": "a photo of large gray bus"
+          }
+        ]
+      },
+      {
+        "index": 324,
+        "video_id": "V2",
+        "time_s": 21.0,
+        "score": 0.29015466570854187,
+        "support": 0.2654779553413391,
+        "checks": [
+          {
+            "phrase": "large white bus",
+            "archive_gap": 0.02467671036720276,
+            "color_gap": 0.006739318370819092,
+            "alternative": "a photo of large gray bus"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "Q03",
+    "support": 0.2860516905784607,
+    "candidates": [
+      {
+        "index": 370,
+        "video_id": "V2",
+        "time_s": 32.5,
+        "score": 0.2860516905784607,
+        "support": 0.2860516905784607,
+        "checks": []
+      },
+      {
+        "index": 381,
+        "video_id": "V2",
+        "time_s": 35.266667,
+        "score": 0.2821044623851776,
+        "support": 0.2821044623851776,
+        "checks": []
+      },
+      {
+        "index": 361,
+        "video_id": "V2",
+        "time_s": 30.266667,
+        "score": 0.2596448063850403,
+        "support": 0.2596448063850403,
+        "checks": []
+      }
+    ]
+  },
+  {
+    "id": "Q04",
+    "support": 0.2444886863231659,
+    "candidates": [
+      {
+        "index": 230,
+        "video_id": "V1",
+        "time_s": 57.5,
+        "score": 0.2504385709762573,
+        "support": 0.2444886863231659,
+        "checks": [
+          {
+            "phrase": "person seated",
+            "archive_gap": 0.005949884653091431,
+            "color_gap": 0.0,
+            "alternative": null
+          }
+        ]
+      },
+      {
+        "index": 238,
+        "video_id": "V1",
+        "time_s": 59.5,
+        "score": 0.24509014189243317,
+        "support": 0.24146033823490143,
+        "checks": [
+          {
+            "phrase": "person seated",
+            "archive_gap": 0.0036298036575317383,
+            "color_gap": 0.0,
+            "alternative": null
+          }
+        ]
+      },
+      {
+        "index": 219,
+        "video_id": "V1",
+        "time_s": 54.766667,
+        "score": 0.2449011355638504,
+        "support": 0.2357521653175354,
+        "checks": [
+          {
+            "phrase": "person seated",
+            "archive_gap": 0.009148970246315002,
+            "color_gap": 0.0,
+            "alternative": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "Q05",
+    "support": 0.2392324060201645,
+    "candidates": [
+      {
+        "index": 468,
+        "video_id": "V2",
+        "time_s": 57.0,
+        "score": 0.2392324060201645,
+        "support": 0.2392324060201645,
+        "checks": [
+          {
+            "phrase": "pedestrian",
+            "archive_gap": 0.0,
+            "color_gap": 0.0,
+            "alternative": null
+          }
+        ]
+      },
+      {
+        "index": 459,
+        "video_id": "V2",
+        "time_s": 54.766667,
+        "score": 0.23673757910728455,
+        "support": 0.23398396372795105,
+        "checks": [
+          {
+            "phrase": "pedestrian",
+            "archive_gap": 0.002753615379333496,
+            "color_gap": 0.0,
+            "alternative": null
+          }
+        ]
+      },
+      {
+        "index": 449,
+        "video_id": "V2",
+        "time_s": 52.266667,
+        "score": 0.2364400029182434,
+        "support": 0.23044827580451965,
+        "checks": [
+          {
+            "phrase": "pedestrian",
+            "archive_gap": 0.005991727113723755,
+            "color_gap": 0.0,
+            "alternative": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "Q06",
+    "support": 0.2449507713317871,
+    "candidates": [
+      {
+        "index": 6,
+        "video_id": "V1",
+        "time_s": 1.5,
+        "score": 0.25207117199897766,
+        "support": 0.23443086445331573,
+        "checks": [
+          {
+            "phrase": "camouflage-pattern backpack",
+            "archive_gap": 0.017640307545661926,
+            "color_gap": 0.0,
+            "alternative": null
+          }
+        ]
+      },
+      {
+        "index": 236,
+        "video_id": "V1",
+        "time_s": 59.0,
+        "score": 0.2506367862224579,
+        "support": 0.2449507713317871,
+        "checks": [
+          {
+            "phrase": "camouflage-pattern backpack",
+            "archive_gap": 0.005686014890670776,
+            "color_gap": 0.0,
+            "alternative": null
+          }
+        ]
+      },
+      {
+        "index": 228,
+        "video_id": "V1",
+        "time_s": 57.0,
+        "score": 0.2480308562517166,
+        "support": 0.23350876569747925,
+        "checks": [
+          {
+            "phrase": "camouflage-pattern backpack",
+            "archive_gap": 0.014522090554237366,
+            "color_gap": 0.0,
+            "alternative": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "Q07",
+    "support": 0.24343082308769226,
+    "candidates": [
+      {
+        "index": 437,
+        "video_id": "V2",
+        "time_s": 49.266667,
+        "score": 0.25303858518600464,
+        "support": 0.24343082308769226,
+        "checks": [
+          {
+            "phrase": "small red fire hydrant",
+            "archive_gap": 0.0036611557006835938,
+            "color_gap": 0.004803881049156189,
+            "alternative": "a photo of small gray fire hydrant"
+          }
+        ]
+      },
+      {
+        "index": 245,
+        "video_id": "V2",
+        "time_s": 1.266667,
+        "score": 0.2512492835521698,
+        "support": 0.23652294278144836,
+        "checks": [
+          {
+            "phrase": "small red fire hydrant",
+            "archive_gap": 0.006970643997192383,
+            "color_gap": 0.007363170385360718,
+            "alternative": "a photo of small gray fire hydrant"
+          }
+        ]
+      },
+      {
+        "index": 452,
+        "video_id": "V2",
+        "time_s": 53.0,
+        "score": 0.2510443329811096,
+        "support": 0.23962891101837158,
+        "checks": [
+          {
+            "phrase": "small red fire hydrant",
+            "archive_gap": 0.002284124493598938,
+            "color_gap": 0.0057077109813690186,
+            "alternative": "a photo of small gray fire hydrant"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "Q08",
+    "support": 0.2439582347869873,
+    "candidates": [
+      {
+        "index": 684,
+        "video_id": "V3",
+        "time_s": 51.0,
+        "score": 0.25066646933555603,
+        "support": 0.2156127542257309,
+        "checks": [
+          {
+            "phrase": "silver drink dispensers",
+            "archive_gap": 0.035053715109825134,
+            "color_gap": 0.0,
+            "alternative": null
+          }
+        ]
+      },
+      {
+        "index": 733,
+        "video_id": "V4",
+        "time_s": 3.266667,
+        "score": 0.25057336688041687,
+        "support": 0.24112555384635925,
+        "checks": [
+          {
+            "phrase": "silver drink dispensers",
+            "archive_gap": 0.009447813034057617,
+            "color_gap": 0.0,
+            "alternative": null
+          }
+        ]
+      },
+      {
+        "index": 764,
+        "video_id": "V4",
+        "time_s": 11.0,
+        "score": 0.2504853904247284,
+        "support": 0.2439582347869873,
+        "checks": [
+          {
+            "phrase": "silver drink dispensers",
+            "archive_gap": 0.006527155637741089,
+            "color_gap": 0.0,
+            "alternative": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "Q09",
+    "support": 0.273878812789917,
+    "candidates": [
+      {
+        "index": 943,
+        "video_id": "V4",
+        "time_s": 55.766667,
+        "score": 0.29243770241737366,
+        "support": 0.273878812789917,
+        "checks": [
+          {
+            "phrase": "orange snack packets",
+            "archive_gap": 0.0010217726230621338,
+            "color_gap": 0.009279444813728333,
+            "alternative": "a photo of blue snack packets"
+          }
+        ]
+      },
+      {
+        "index": 723,
+        "video_id": "V4",
+        "time_s": 0.766667,
+        "score": 0.2917763888835907,
+        "support": 0.26164647936820984,
+        "checks": [
+          {
+            "phrase": "orange snack packets",
+            "archive_gap": 0.0049986690282821655,
+            "color_gap": 0.01506495475769043,
+            "alternative": "a photo of blue snack packets"
+          }
+        ]
+      },
+      {
+        "index": 930,
+        "video_id": "V4",
+        "time_s": 52.5,
+        "score": 0.29102131724357605,
+        "support": 0.2666260898113251,
+        "checks": [
+          {
+            "phrase": "orange snack packets",
+            "archive_gap": 0.0017730742692947388,
+            "color_gap": 0.012197613716125488,
+            "alternative": "a photo of blue snack packets"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "Q10",
+    "support": 0.29938945174217224,
+    "candidates": [
+      {
+        "index": 480,
+        "video_id": "V3",
+        "time_s": 0.0,
+        "score": 0.29938945174217224,
+        "support": 0.29938945174217224,
+        "checks": []
+      },
+      {
+        "index": 556,
+        "video_id": "V3",
+        "time_s": 19.0,
+        "score": 0.2986617982387543,
+        "support": 0.2986617982387543,
+        "checks": []
+      },
+      {
+        "index": 564,
+        "video_id": "V3",
+        "time_s": 21.0,
+        "score": 0.29862940311431885,
+        "support": 0.29862940311431885,
+        "checks": []
+      }
+    ]
+  },
+  {
+    "id": "Q11",
+    "support": 0.2614440619945526,
+    "candidates": [
+      {
+        "index": 829,
+        "video_id": "V4",
+        "time_s": 27.266667,
+        "score": 0.2614440619945526,
+        "support": 0.2614440619945526,
+        "checks": []
+      },
+      {
+        "index": 845,
+        "video_id": "V4",
+        "time_s": 31.266667,
+        "score": 0.256957083940506,
+        "support": 0.256957083940506,
+        "checks": []
+      },
+      {
+        "index": 855,
+        "video_id": "V4",
+        "time_s": 33.766667,
+        "score": 0.25678911805152893,
+        "support": 0.25678911805152893,
+        "checks": []
+      }
+    ]
+  },
+  {
+    "id": "Q12",
+    "support": 0.2814904451370239,
+    "candidates": [
+      {
+        "index": 699,
+        "video_id": "V3",
+        "time_s": 54.766667,
+        "score": 0.2814904451370239,
+        "support": 0.2814904451370239,
+        "checks": []
+      },
+      {
+        "index": 691,
+        "video_id": "V3",
+        "time_s": 52.766667,
+        "score": 0.2810327410697937,
+        "support": 0.2810327410697937,
+        "checks": []
+      },
+      {
+        "index": 481,
+        "video_id": "V3",
+        "time_s": 0.266667,
+        "score": 0.28094935417175293,
+        "support": 0.28094935417175293,
+        "checks": []
+      }
+    ]
+  },
+  {
+    "id": "Q13",
+    "support": 0.29764971137046814,
+    "candidates": [
+      {
+        "index": 823,
+        "video_id": "V4",
+        "time_s": 25.766667,
+        "score": 0.29764971137046814,
+        "support": 0.29764971137046814,
+        "checks": []
+      },
+      {
+        "index": 725,
+        "video_id": "V4",
+        "time_s": 1.266667,
+        "score": 0.2918415069580078,
+        "support": 0.2918415069580078,
+        "checks": []
+      },
+      {
+        "index": 740,
+        "video_id": "V4",
+        "time_s": 5.0,
+        "score": 0.29032281041145325,
+        "support": 0.29032281041145325,
+        "checks": []
+      }
+    ]
+  },
+  {
+    "id": "Q14",
+    "support": 0.2245507687330246,
+    "candidates": [
+      {
+        "index": 659,
+        "video_id": "V3",
+        "time_s": 44.766667,
+        "score": 0.283833384513855,
+        "support": 0.2245507687330246,
+        "checks": [
+          {
+            "phrase": "cyclist",
+            "archive_gap": 0.05928261578083038,
+            "color_gap": 0.0,
+            "alternative": null
+          }
+        ]
+      },
+      {
+        "index": 651,
+        "video_id": "V3",
+        "time_s": 42.766667,
+        "score": 0.27342233061790466,
+        "support": 0.2038765847682953,
+        "checks": [
+          {
+            "phrase": "cyclist",
+            "archive_gap": 0.06954574584960938,
+            "color_gap": 0.0,
+            "alternative": null
+          }
+        ]
+      },
+      {
+        "index": 683,
+        "video_id": "V3",
+        "time_s": 50.766667,
+        "score": 0.2713552415370941,
+        "support": 0.20626935362815857,
+        "checks": [
+          {
+            "phrase": "cyclist",
+            "archive_gap": 0.06508588790893555,
+            "color_gap": 0.0,
+            "alternative": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "Q15",
+    "support": 0.23409707844257355,
+    "candidates": [
+      {
+        "index": 215,
+        "video_id": "V1",
+        "time_s": 53.766667,
+        "score": 0.25960811972618103,
+        "support": 0.23409707844257355,
+        "checks": [
+          {
+            "phrase": "small",
+            "archive_gap": 0.025511041283607483,
+            "color_gap": 0.0,
+            "alternative": null
+          }
+        ]
+      },
+      {
+        "index": 66,
+        "video_id": "V1",
+        "time_s": 16.5,
+        "score": 0.2564604878425598,
+        "support": 0.23213589191436768,
+        "checks": [
+          {
+            "phrase": "small",
+            "archive_gap": 0.02432459592819214,
+            "color_gap": 0.0,
+            "alternative": null
+          }
+        ]
+      },
+      {
+        "index": 173,
+        "video_id": "V1",
+        "time_s": 43.266667,
+        "score": 0.2563527524471283,
+        "support": 0.23175792396068573,
+        "checks": [
+          {
+            "phrase": "small",
+            "archive_gap": 0.024594828486442566,
+            "color_gap": 0.0,
+            "alternative": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "Q16",
+    "support": 0.22369861602783203,
+    "candidates": [
+      {
+        "index": 303,
+        "video_id": "V2",
+        "time_s": 15.766667,
+        "score": 0.2811799645423889,
+        "support": 0.22369861602783203,
+        "checks": [
+          {
+            "phrase": "bright yellow school bus",
+            "archive_gap": 0.006044626235961914,
+            "color_gap": 0.028740674257278442,
+            "alternative": "a photo of bright gray school bus"
+          }
+        ]
+      },
+      {
+        "index": 321,
+        "video_id": "V2",
+        "time_s": 20.266667,
+        "score": 0.27837589383125305,
+        "support": 0.21564605832099915,
+        "checks": [
+          {
+            "phrase": "bright yellow school bus",
+            "archive_gap": 0.012065529823303223,
+            "color_gap": 0.03136491775512695,
+            "alternative": "a photo of bright gray school bus"
+          }
+        ]
+      },
+      {
+        "index": 312,
+        "video_id": "V2",
+        "time_s": 18.0,
+        "score": 0.2780781090259552,
+        "support": 0.22331592440605164,
+        "checks": [
+          {
+            "phrase": "bright yellow school bus",
+            "archive_gap": 0.0002384483814239502,
+            "color_gap": 0.027381092309951782,
+            "alternative": "a photo of bright gray school bus"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "Q17",
+    "support": 0.2273792326450348,
+    "candidates": [
+      {
+        "index": 236,
+        "video_id": "V1",
+        "time_s": 59.0,
+        "score": 0.25057142972946167,
+        "support": 0.2273792326450348,
+        "checks": [
+          {
+            "phrase": "light-colored handbag",
+            "archive_gap": 0.0017955899238586426,
+            "color_gap": 0.0,
+            "alternative": null
+          },
+          {
+            "phrase": "light top",
+            "archive_gap": 0.02319219708442688,
+            "color_gap": 0.0,
+            "alternative": null
+          }
+        ]
+      },
+      {
+        "index": 199,
+        "video_id": "V1",
+        "time_s": 49.766667,
+        "score": 0.2446810007095337,
+        "support": 0.2233092486858368,
+        "checks": [
+          {
+            "phrase": "light-colored handbag",
+            "archive_gap": 0.004308983683586121,
+            "color_gap": 0.0,
+            "alternative": null
+          },
+          {
+            "phrase": "light top",
+            "archive_gap": 0.0213717520236969,
+            "color_gap": 0.0,
+            "alternative": null
+          }
+        ]
+      },
+      {
+        "index": 173,
+        "video_id": "V1",
+        "time_s": 43.266667,
+        "score": 0.2442675679922104,
+        "support": 0.2200387418270111,
+        "checks": [
+          {
+            "phrase": "light-colored handbag",
+            "archive_gap": 0.0043710023164749146,
+            "color_gap": 0.0,
+            "alternative": null
+          },
+          {
+            "phrase": "light top",
+            "archive_gap": 0.02422882616519928,
+            "color_gap": 0.0,
+            "alternative": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "Q18",
+    "support": 0.2536439597606659,
+    "candidates": [
+      {
+        "index": 949,
+        "video_id": "V4",
+        "time_s": 57.266667,
+        "score": 0.28866851329803467,
+        "support": 0.2422254979610443,
+        "checks": [
+          {
+            "phrase": "bright yellow motorcycle helmet",
+            "archive_gap": 0.030153393745422363,
+            "color_gap": 0.023221507668495178,
+            "alternative": "a photo of bright blue motorcycle helmet"
+          }
+        ]
+      },
+      {
+        "index": 834,
+        "video_id": "V4",
+        "time_s": 28.5,
+        "score": 0.28833135962486267,
+        "support": 0.2536439597606659,
+        "checks": [
+          {
+            "phrase": "bright yellow motorcycle helmet",
+            "archive_gap": 0.029903113842010498,
+            "color_gap": 0.01734369993209839,
+            "alternative": "a photo of bright purple motorcycle helmet"
+          }
+        ]
+      },
+      {
+        "index": 849,
+        "video_id": "V4",
+        "time_s": 32.266667,
+        "score": 0.28792354464530945,
+        "support": 0.25317394733428955,
+        "checks": [
+          {
+            "phrase": "bright yellow motorcycle helmet",
+            "archive_gap": 0.031105682253837585,
+            "color_gap": 0.01737479865550995,
+            "alternative": "a photo of bright purple motorcycle helmet"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "Q19",
+    "support": 0.2556638717651367,
+    "candidates": [
+      {
+        "index": 927,
+        "video_id": "V4",
+        "time_s": 51.766667,
+        "score": 0.26490622758865356,
+        "support": 0.2556638717651367,
+        "checks": [
+          {
+            "phrase": "exchange",
+            "archive_gap": 0.009242355823516846,
+            "color_gap": 0.0,
+            "alternative": null
+          }
+        ]
+      },
+      {
+        "index": 828,
+        "video_id": "V4",
+        "time_s": 27.0,
+        "score": 0.25876566767692566,
+        "support": 0.24898070096969604,
+        "checks": [
+          {
+            "phrase": "exchange",
+            "archive_gap": 0.009784966707229614,
+            "color_gap": 0.0,
+            "alternative": null
+          }
+        ]
+      },
+      {
+        "index": 773,
+        "video_id": "V4",
+        "time_s": 13.266667,
+        "score": 0.2586267590522766,
+        "support": 0.24606391787528992,
+        "checks": [
+          {
+            "phrase": "exchange",
+            "archive_gap": 0.012562841176986694,
+            "color_gap": 0.0,
+            "alternative": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "Q20",
+    "support": 0.18475200235843658,
+    "candidates": [
+      {
+        "index": 230,
+        "video_id": "V1",
+        "time_s": 57.5,
+        "score": 0.24138976633548737,
+        "support": 0.18475200235843658,
+        "checks": [
+          {
+            "phrase": "red bicycle parked",
+            "archive_gap": 0.05663776397705078,
+            "color_gap": 0.02335117757320404,
+            "alternative": "a photo of gray bicycle parked"
+          }
+        ]
+      },
+      {
+        "index": 219,
+        "video_id": "V1",
+        "time_s": 54.766667,
+        "score": 0.23499494791030884,
+        "support": 0.16683752834796906,
+        "checks": [
+          {
+            "phrase": "red bicycle parked",
+            "archive_gap": 0.06815741956233978,
+            "color_gap": 0.03205189108848572,
+            "alternative": "a photo of gray bicycle parked"
+          }
+        ]
+      },
+      {
+        "index": 53,
+        "video_id": "V1",
+        "time_s": 13.266667,
+        "score": 0.23328886926174164,
+        "support": 0.1661069691181183,
+        "checks": [
+          {
+            "phrase": "red bicycle parked",
+            "archive_gap": 0.06718190014362335,
+            "color_gap": 0.028449684381484985,
+            "alternative": "a photo of gray bicycle parked"
+          }
+        ]
+      }
+    ]
+  }
+]

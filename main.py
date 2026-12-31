@@ -126,6 +126,9 @@ def sheet(path, hits, rows, index):
     with (index / "previews.bin").open("rb") as f:
         for j, (i, a) in enumerate(hits):
             x, y = 480*(j%2), 310*(j//2)
+            if a["status"]=="NOT_FOUND":
+                draw.text((x+20,y+130),f"{a['id']}   NOT_FOUND",font=font,fill="white")
+                continue
             offset, size = rows[i][2:]
             f.seek(offset)
             im = Image.open(io.BytesIO(f.read(size)))
@@ -148,10 +151,34 @@ def search(args):
         raise ValueError("Index and metadata differ in length")
     enc = Encoder(meta["revision"])
     mode = getattr(args, "mode", None) or ("center" if matrix.ndim == 2 else "selected")
+    policy = getattr(args, "policy", "off")
+    records = []
+    if policy in ("contrast", "probe"):
+        from contrast import measure, choose
+        cfg = Path(__file__).with_name("contrast_config.json")
+        threshold = -10.0 if policy == "probe" else read(cfg)["threshold"]
+        MODEL_ID, REV = "clip-phrase-consistency", meta["revision"]
+    elif policy != "off":
+        from rejection import evidence, decide
+        from verify_model import Verifier, MODEL_ID, REV
+        threshold = 0.0
+        cfg = Path(__file__).with_name("rejection_config.json")
+        if policy == "calibrated" and cfg.exists():
+            threshold = read(cfg)["itm"]
+        verifier = Verifier(enc.device)
     def run(q):
         v = enc.encode(text=[q["text"]])[0]
-        return rank(q, v, matrix, rows, mode), v
+        if policy == "off":
+            return rank(q, v, matrix, rows, mode), v
+        if policy in ("contrast","probe"):
+            rec = measure(q,v,matrix,rows,mode,enc)
+            records.append(rec)
+            return choose(rec,threshold),v
+        rec = evidence(q, v, matrix, rows, mode, root, verifier)
+        records.append(rec)
+        return decide(rec, threshold), v
     run(queries[0])
+    records.clear()
     times, hits, texts = [], [], []
     for q in queries:
         start = perf_counter()
@@ -166,6 +193,9 @@ def search(args):
     metrics = read(root / "build_metrics.json")
     metrics.update(mode=mode, search_device=enc.name, warm_ms=times,
                    warm_mean_ms=float(np.mean(times)), warm_median_ms=float(np.median(times)))
+    if policy != "off":
+        metrics.update(verifier=MODEL_ID, verifier_revision=REV, threshold=threshold)
+        save(dest/"diagnostics.json", records)
     save(dest / "metrics.json", metrics)
     print(metrics)
     if getattr(args, "baseline", None):
@@ -207,8 +237,11 @@ if __name__ == "__main__":
     p = sub.add_parser("search")
     for key in ("index", "queries", "out"):
         p.add_argument("--"+key, type=Path, required=True)
+    p.add_argument("--policy", choices=["off","raw","calibrated","contrast","probe"], default="contrast")
     p.add_argument("--mode", choices=MODES)
     p.add_argument("--baseline", type=Path, help="Frozen answers for paired comparison")
     p.set_defaults(func=search)
     args = cli.parse_args()
+    if getattr(args,"baseline",None) and args.policy!="off":
+        cli.error("For the Stage 2 paired comparison use --policy off")
     args.func(args)

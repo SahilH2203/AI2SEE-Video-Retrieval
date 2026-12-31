@@ -26,5 +26,5 @@ if __name__ == "__main__":
     subprocess.run([sys.executable,"-m","unittest","-v"],check=True)
     subprocess.run([sys.executable,"main.py","search","--index","index/stage2_multi",
                     "--queries","queries_all.json","--out",str(folder/"answers.json"),
-                    "--baseline","stage2/baseline/answers.json"],check=True)
+                    "--policy","off","--baseline","stage2/baseline/answers.json"],check=True)
     check(folder,sweep)

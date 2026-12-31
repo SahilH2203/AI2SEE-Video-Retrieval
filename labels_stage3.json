@@ -1,0 +1,4 @@
+{
+  "calibration": {"Q02":true,"Q06":true,"Q08":true,"Q14":false,"Q16":false,"Q17":true},
+  "held_out": {"Q01":true,"Q03":true,"Q04":true,"Q05":true,"Q07":true,"Q09":true,"Q10":true,"Q11":true,"Q12":true,"Q13":true,"Q15":true,"Q18":false,"Q19":true,"Q20":false}
+}

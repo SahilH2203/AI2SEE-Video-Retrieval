@@ -16,3 +16,6 @@
 - Added split evaluation and regression tests. Use --policy off to reproduce Stage 2.
 - Added offline CLIP phrase checks as the default, retained BLIP as a comparison and added a reproducible reporting command.
 - Keep the original top-ranked evidence for accepted requests. Added a regression check for lower-ranked candidates triggering acceptance.
+
+## Stage 4
+- Added same-clip event ordering, rising-transition scoring, cached CLIP text batches, matched offline benchmarks, temporal tests and evidence strips.

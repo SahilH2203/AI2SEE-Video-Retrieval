@@ -57,6 +57,10 @@ class Encoder:
                 features = self.model.get_text_features(**x)
             return self.torch.nn.functional.normalize(features.float(), dim=-1).cpu().numpy()
 
+def sync(enc):
+    if str(enc.device).startswith("cuda"):
+        enc.torch.cuda.synchronize(enc.device)
+
 def build(args):
     start = perf_counter()
     files = sorted(p for p in args.videos.iterdir() if p.suffix.lower() == ".mp4")
@@ -70,6 +74,7 @@ def build(args):
         raise ValueError("Invalid batch size")
     multi = getattr(args, "multi", False)
     nviews = 8 if multi else 1
+    sync(enc)
     ready = perf_counter()
     rows, vectors, pending, counts = [], [], [], {}
     # Pack previews into one file so search needs no access to source clips.
@@ -102,6 +107,7 @@ def build(args):
     save(out / "model.json", dict(model=MODEL, revision=enc.revision, fps=args.fps))
     sizes = {f:(out / f).stat().st_size for f in
              ("vectors.npy", "frames.json", "model.json", "previews.bin")}
+    sync(enc)
     metrics = dict(model=MODEL, revision=enc.revision, device=enc.name, batch=batch,
                    views_per_frame=nviews, embeddings=len(rows)*nviews,
                    fps=args.fps, frames_processed=len(rows), per_video=counts,
@@ -153,6 +159,17 @@ def search(args):
     mode = getattr(args, "mode", None) or ("center" if matrix.ndim == 2 else "selected")
     policy = getattr(args, "policy", "off")
     records = []
+    if policy=="temporal":
+        from temporal import Engine
+        cutoff=read(Path(__file__).with_name("contrast_config.json"))["threshold"]
+        engine=Engine(enc,matrix,rows,cutoff)
+        predictions=[engine.query(q) for q in queries]
+        save(args.out,[a for _,a,_ in predictions])
+        dest=args.out.parent/"results"
+        dest.mkdir(parents=True,exist_ok=True)
+        save(dest/"temporal.json",[r for _,_,r in predictions])
+        sheet(dest/"contact_sheet.jpg",[(i,a) for i,a,_ in predictions],rows,root)
+        return
     if policy in ("contrast", "probe"):
         from contrast import measure, choose
         cfg = Path(__file__).with_name("contrast_config.json")
@@ -237,7 +254,7 @@ if __name__ == "__main__":
     p = sub.add_parser("search")
     for key in ("index", "queries", "out"):
         p.add_argument("--"+key, type=Path, required=True)
-    p.add_argument("--policy", choices=["off","raw","calibrated","contrast","probe"], default="contrast")
+    p.add_argument("--policy", choices=["off","raw","calibrated","contrast","probe","temporal"], default="temporal")
     p.add_argument("--mode", choices=MODES)
     p.add_argument("--baseline", type=Path, help="Frozen answers for paired comparison")
     p.set_defaults(func=search)

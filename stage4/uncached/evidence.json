@@ -1,0 +1,168 @@
+[
+  {
+    "id": "Q01",
+    "support": 0.2639719992876053,
+    "method": "static"
+  },
+  {
+    "id": "Q02",
+    "support": 0.2984716594219208,
+    "method": "static"
+  },
+  {
+    "id": "Q03",
+    "support": 0.2860516905784607,
+    "method": "static"
+  },
+  {
+    "id": "Q04",
+    "support": 0.2444886863231659,
+    "method": "static"
+  },
+  {
+    "id": "Q05",
+    "support": 0.2392324060201645,
+    "method": "after",
+    "video_id": "V2",
+    "original_s": 57.0,
+    "target": "a pedestrian walking left across the foreground",
+    "references": [
+      "the bus",
+      "bicycle"
+    ],
+    "reference_s": [
+      21.0,
+      35.5
+    ],
+    "target_s": 57.0
+  },
+  {
+    "id": "Q06",
+    "support": 0.2449507713317871,
+    "method": "static"
+  },
+  {
+    "id": "Q07",
+    "support": 0.24343082308769226,
+    "method": "static"
+  },
+  {
+    "id": "Q08",
+    "support": 0.2439582347869873,
+    "method": "static"
+  },
+  {
+    "id": "Q09",
+    "support": 0.273878812789917,
+    "method": "static"
+  },
+  {
+    "id": "Q10",
+    "support": 0.29938945174217224,
+    "method": "static"
+  },
+  {
+    "id": "Q11",
+    "support": 0.2614440619945526,
+    "method": "static"
+  },
+  {
+    "id": "Q12",
+    "support": 0.2814904451370239,
+    "method": "static"
+  },
+  {
+    "id": "Q13",
+    "support": 0.29764971137046814,
+    "method": "rise",
+    "video_id": "V4",
+    "original_s": 25.766667,
+    "window_s": 1.5,
+    "target_s": 1.266667
+  },
+  {
+    "id": "Q14",
+    "support": 0.2245507687330246,
+    "method": "rejected"
+  },
+  {
+    "id": "Q15",
+    "support": 0.23409707844257355,
+    "method": "static"
+  },
+  {
+    "id": "Q16",
+    "support": 0.22369861602783203,
+    "method": "rejected"
+  },
+  {
+    "id": "Q17",
+    "support": 0.2273792326450348,
+    "method": "static"
+  },
+  {
+    "id": "Q18",
+    "support": 0.2536439597606659,
+    "method": "static"
+  },
+  {
+    "id": "Q19",
+    "support": 0.2556638717651367,
+    "method": "static"
+  },
+  {
+    "id": "Q20",
+    "support": 0.18475200235843658,
+    "method": "rejected"
+  },
+  {
+    "id": "Q21",
+    "support": 0.2621958404779434,
+    "method": "static"
+  },
+  {
+    "id": "Q22",
+    "support": 0.2497527003288269,
+    "method": "before",
+    "video_id": "V2",
+    "original_s": 18.266667,
+    "target": "the bus crossing in front of the orange lift",
+    "references": [
+      "the cyclist"
+    ],
+    "reference_s": [
+      34.0
+    ],
+    "target_s": 18.266667
+  },
+  {
+    "id": "Q23",
+    "support": 0.2654404640197754,
+    "method": "after",
+    "video_id": "V4",
+    "original_s": 27.266667,
+    "target": "the customer upright again with the bag on their shoulder at the snack table",
+    "references": [
+      "a person bending down over a black bag"
+    ],
+    "reference_s": [
+      26.266666666666666
+    ],
+    "target_s": 53.766667
+  },
+  {
+    "id": "Q24",
+    "support": 0.2630428522825241,
+    "method": "after",
+    "video_id": "V3",
+    "original_s": 53.0,
+    "target": "the dark-clothed person walking left across the open gym floor toward the drinks table",
+    "references": [
+      "someone in light blue at the drinks table"
+    ],
+    "reference_s": [
+      50.266666666666666
+    ],
+    "target_s": 53.0
+  }
+]

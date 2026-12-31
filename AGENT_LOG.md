@@ -17,3 +17,8 @@
 - Decision: compare raw similarity and z-scores with an image-text verifier. Evaluate rejection separately from timestamp correctness.
 - Follow-up: the BLIP run rejected Q11 and no false matches. I asked the agent to use existing embeddings only. The agent added a phrase-consistency check, tests for mismatched scenes and competing colors, and a decision replay. The final report separates threshold fitting from the remaining examples and flags the exploratory design.
 - Final review: Q08 moved from the correct gym table to a hallway despite an unchanged presence label. I separated the presence gate from ranking and added a regression test and an all-query timestamp check. The earlier contrast report is retained under stage3/contrast_first/.
+
+## Stage 4
+- Instruction: preserve the offline index, add event ordering, and isolate repeated text encoding in matched benchmarks.
+- Agent check: the first synthetic rise test selected sample 4, one sample after the expected midpoint. Reducing the static contribution from 45% to 20% restored sample 3. The agent also exercised the benchmark on a synthetic index with a mock text encoder.
+- Decision: use the stronger transition weight and a bounded text-batch cache. The runner compares all decisions, clip IDs, times and scores before reporting a speed ratio. This equivalence check does not establish visual correctness.

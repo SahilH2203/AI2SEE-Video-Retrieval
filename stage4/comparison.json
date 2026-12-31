@@ -1,0 +1,558 @@
+[
+  {
+    "id": "Q01",
+    "stage3": {
+      "id": "Q01",
+      "status": "FOUND",
+      "video_id": "V1",
+      "time_s": 59.0,
+      "score": 0.28506937623023987
+    },
+    "final": {
+      "id": "Q01",
+      "status": "FOUND",
+      "video_id": "V1",
+      "time_s": 59.0,
+      "score": 0.28506937623023987
+    },
+    "evidence": {
+      "id": "Q01",
+      "support": 0.2639719992876053,
+      "method": "static"
+    }
+  },
+  {
+    "id": "Q02",
+    "stage3": {
+      "id": "Q02",
+      "status": "FOUND",
+      "video_id": "V2",
+      "time_s": 18.766667,
+      "score": 0.29935958981513977
+    },
+    "final": {
+      "id": "Q02",
+      "status": "FOUND",
+      "video_id": "V2",
+      "time_s": 18.766667,
+      "score": 0.29935958981513977
+    },
+    "evidence": {
+      "id": "Q02",
+      "support": 0.2984716594219208,
+      "method": "static"
+    }
+  },
+  {
+    "id": "Q03",
+    "stage3": {
+      "id": "Q03",
+      "status": "FOUND",
+      "video_id": "V2",
+      "time_s": 32.5,
+      "score": 0.2860516905784607
+    },
+    "final": {
+      "id": "Q03",
+      "status": "FOUND",
+      "video_id": "V2",
+      "time_s": 32.5,
+      "score": 0.2860516905784607
+    },
+    "evidence": {
+      "id": "Q03",
+      "support": 0.2860516905784607,
+      "method": "static"
+    }
+  },
+  {
+    "id": "Q04",
+    "stage3": {
+      "id": "Q04",
+      "status": "FOUND",
+      "video_id": "V1",
+      "time_s": 57.5,
+      "score": 0.2504385709762573
+    },
+    "final": {
+      "id": "Q04",
+      "status": "FOUND",
+      "video_id": "V1",
+      "time_s": 57.5,
+      "score": 0.2504385709762573
+    },
+    "evidence": {
+      "id": "Q04",
+      "support": 0.2444886863231659,
+      "method": "static"
+    }
+  },
+  {
+    "id": "Q05",
+    "stage3": {
+      "id": "Q05",
+      "status": "FOUND",
+      "video_id": "V2",
+      "time_s": 57.0,
+      "score": 0.2392324060201645
+    },
+    "final": {
+      "id": "Q05",
+      "status": "FOUND",
+      "video_id": "V2",
+      "time_s": 57.0,
+      "score": 0.2392324060201645
+    },
+    "evidence": {
+      "id": "Q05",
+      "support": 0.2392324060201645,
+      "method": "after",
+      "video_id": "V2",
+      "original_s": 57.0,
+      "target": "a pedestrian walking left across the foreground",
+      "references": [
+        "the bus",
+        "bicycle"
+      ],
+      "reference_s": [
+        21.0,
+        35.5
+      ],
+      "target_s": 57.0
+    }
+  },
+  {
+    "id": "Q06",
+    "stage3": {
+      "id": "Q06",
+      "status": "FOUND",
+      "video_id": "V1",
+      "time_s": 1.5,
+      "score": 0.25207117199897766
+    },
+    "final": {
+      "id": "Q06",
+      "status": "FOUND",
+      "video_id": "V1",
+      "time_s": 1.5,
+      "score": 0.25207117199897766
+    },
+    "evidence": {
+      "id": "Q06",
+      "support": 0.2449507713317871,
+      "method": "static"
+    }
+  },
+  {
+    "id": "Q07",
+    "stage3": {
+      "id": "Q07",
+      "status": "FOUND",
+      "video_id": "V2",
+      "time_s": 49.266667,
+      "score": 0.25303858518600464
+    },
+    "final": {
+      "id": "Q07",
+      "status": "FOUND",
+      "video_id": "V2",
+      "time_s": 49.266667,
+      "score": 0.25303858518600464
+    },
+    "evidence": {
+      "id": "Q07",
+      "support": 0.24343082308769226,
+      "method": "static"
+    }
+  },
+  {
+    "id": "Q08",
+    "stage3": {
+      "id": "Q08",
+      "status": "FOUND",
+      "video_id": "V3",
+      "time_s": 51.0,
+      "score": 0.25066646933555603
+    },
+    "final": {
+      "id": "Q08",
+      "status": "FOUND",
+      "video_id": "V3",
+      "time_s": 51.0,
+      "score": 0.25066646933555603
+    },
+    "evidence": {
+      "id": "Q08",
+      "support": 0.2439582347869873,
+      "method": "static"
+    }
+  },
+  {
+    "id": "Q09",
+    "stage3": {
+      "id": "Q09",
+      "status": "FOUND",
+      "video_id": "V4",
+      "time_s": 55.766667,
+      "score": 0.29243770241737366
+    },
+    "final": {
+      "id": "Q09",
+      "status": "FOUND",
+      "video_id": "V4",
+      "time_s": 55.766667,
+      "score": 0.29243770241737366
+    },
+    "evidence": {
+      "id": "Q09",
+      "support": 0.273878812789917,
+      "method": "static"
+    }
+  },
+  {
+    "id": "Q10",
+    "stage3": {
+      "id": "Q10",
+      "status": "FOUND",
+      "video_id": "V3",
+      "time_s": 0.0,
+      "score": 0.29938945174217224
+    },
+    "final": {
+      "id": "Q10",
+      "status": "FOUND",
+      "video_id": "V3",
+      "time_s": 0.0,
+      "score": 0.29938945174217224
+    },
+    "evidence": {
+      "id": "Q10",
+      "support": 0.29938945174217224,
+      "method": "static"
+    }
+  },
+  {
+    "id": "Q11",
+    "stage3": {
+      "id": "Q11",
+      "status": "FOUND",
+      "video_id": "V4",
+      "time_s": 27.266667,
+      "score": 0.2614440619945526
+    },
+    "final": {
+      "id": "Q11",
+      "status": "FOUND",
+      "video_id": "V4",
+      "time_s": 27.266667,
+      "score": 0.2614440619945526
+    },
+    "evidence": {
+      "id": "Q11",
+      "support": 0.2614440619945526,
+      "method": "static"
+    }
+  },
+  {
+    "id": "Q12",
+    "stage3": {
+      "id": "Q12",
+      "status": "FOUND",
+      "video_id": "V3",
+      "time_s": 54.766667,
+      "score": 0.2814904451370239
+    },
+    "final": {
+      "id": "Q12",
+      "status": "FOUND",
+      "video_id": "V3",
+      "time_s": 54.766667,
+      "score": 0.2814904451370239
+    },
+    "evidence": {
+      "id": "Q12",
+      "support": 0.2814904451370239,
+      "method": "static"
+    }
+  },
+  {
+    "id": "Q13",
+    "stage3": {
+      "id": "Q13",
+      "status": "FOUND",
+      "video_id": "V4",
+      "time_s": 25.766667,
+      "score": 0.29764971137046814
+    },
+    "final": {
+      "id": "Q13",
+      "status": "FOUND",
+      "video_id": "V4",
+      "time_s": 1.266667,
+      "score": 0.2918415069580078
+    },
+    "evidence": {
+      "id": "Q13",
+      "support": 0.29764971137046814,
+      "method": "rise",
+      "video_id": "V4",
+      "original_s": 25.766667,
+      "window_s": 1.5,
+      "target_s": 1.266667
+    }
+  },
+  {
+    "id": "Q14",
+    "stage3": {
+      "id": "Q14",
+      "status": "NOT_FOUND"
+    },
+    "final": {
+      "id": "Q14",
+      "status": "NOT_FOUND"
+    },
+    "evidence": {
+      "id": "Q14",
+      "support": 0.2245507687330246,
+      "method": "rejected"
+    }
+  },
+  {
+    "id": "Q15",
+    "stage3": {
+      "id": "Q15",
+      "status": "FOUND",
+      "video_id": "V1",
+      "time_s": 53.766667,
+      "score": 0.25960811972618103
+    },
+    "final": {
+      "id": "Q15",
+      "status": "FOUND",
+      "video_id": "V1",
+      "time_s": 53.766667,
+      "score": 0.25960811972618103
+    },
+    "evidence": {
+      "id": "Q15",
+      "support": 0.23409707844257355,
+      "method": "static"
+    }
+  },
+  {
+    "id": "Q16",
+    "stage3": {
+      "id": "Q16",
+      "status": "NOT_FOUND"
+    },
+    "final": {
+      "id": "Q16",
+      "status": "NOT_FOUND"
+    },
+    "evidence": {
+      "id": "Q16",
+      "support": 0.22369861602783203,
+      "method": "rejected"
+    }
+  },
+  {
+    "id": "Q17",
+    "stage3": {
+      "id": "Q17",
+      "status": "FOUND",
+      "video_id": "V1",
+      "time_s": 59.0,
+      "score": 0.25057142972946167
+    },
+    "final": {
+      "id": "Q17",
+      "status": "FOUND",
+      "video_id": "V1",
+      "time_s": 59.0,
+      "score": 0.25057142972946167
+    },
+    "evidence": {
+      "id": "Q17",
+      "support": 0.2273792326450348,
+      "method": "static"
+    }
+  },
+  {
+    "id": "Q18",
+    "stage3": {
+      "id": "Q18",
+      "status": "FOUND",
+      "video_id": "V4",
+      "time_s": 57.266667,
+      "score": 0.28866851329803467
+    },
+    "final": {
+      "id": "Q18",
+      "status": "FOUND",
+      "video_id": "V4",
+      "time_s": 57.266667,
+      "score": 0.28866851329803467
+    },
+    "evidence": {
+      "id": "Q18",
+      "support": 0.2536439597606659,
+      "method": "static"
+    }
+  },
+  {
+    "id": "Q19",
+    "stage3": {
+      "id": "Q19",
+      "status": "FOUND",
+      "video_id": "V4",
+      "time_s": 51.766667,
+      "score": 0.26490622758865356
+    },
+    "final": {
+      "id": "Q19",
+      "status": "FOUND",
+      "video_id": "V4",
+      "time_s": 51.766667,
+      "score": 0.26490622758865356
+    },
+    "evidence": {
+      "id": "Q19",
+      "support": 0.2556638717651367,
+      "method": "static"
+    }
+  },
+  {
+    "id": "Q20",
+    "stage3": {
+      "id": "Q20",
+      "status": "NOT_FOUND"
+    },
+    "final": {
+      "id": "Q20",
+      "status": "NOT_FOUND"
+    },
+    "evidence": {
+      "id": "Q20",
+      "support": 0.18475200235843658,
+      "method": "rejected"
+    }
+  },
+  {
+    "id": "Q21",
+    "stage3": {
+      "id": "Q21",
+      "status": "FOUND",
+      "video_id": "V2",
+      "time_s": 57.0,
+      "score": 0.29815128445625305
+    },
+    "final": {
+      "id": "Q21",
+      "status": "FOUND",
+      "video_id": "V2",
+      "time_s": 57.0,
+      "score": 0.29815128445625305
+    },
+    "evidence": {
+      "id": "Q21",
+      "support": 0.2621958404779434,
+      "method": "static"
+    }
+  },
+  {
+    "id": "Q22",
+    "stage3": {
+      "id": "Q22",
+      "status": "FOUND",
+      "video_id": "V2",
+      "time_s": 18.266667,
+      "score": 0.2542330026626587
+    },
+    "final": {
+      "id": "Q22",
+      "status": "FOUND",
+      "video_id": "V2",
+      "time_s": 18.266667,
+      "score": 0.2542330026626587
+    },
+    "evidence": {
+      "id": "Q22",
+      "support": 0.2497527003288269,
+      "method": "before",
+      "video_id": "V2",
+      "original_s": 18.266667,
+      "target": "the bus crossing in front of the orange lift",
+      "references": [
+        "the cyclist"
+      ],
+      "reference_s": [
+        34.0
+      ],
+      "target_s": 18.266667
+    }
+  },
+  {
+    "id": "Q23",
+    "stage3": {
+      "id": "Q23",
+      "status": "FOUND",
+      "video_id": "V4",
+      "time_s": 27.266667,
+      "score": 0.2688939571380615
+    },
+    "final": {
+      "id": "Q23",
+      "status": "FOUND",
+      "video_id": "V4",
+      "time_s": 53.766667,
+      "score": 0.2545926868915558
+    },
+    "evidence": {
+      "id": "Q23",
+      "support": 0.2654404640197754,
+      "method": "after",
+      "video_id": "V4",
+      "original_s": 27.266667,
+      "target": "the customer upright again with the bag on their shoulder at the snack table",
+      "references": [
+        "a person bending down over a black bag"
+      ],
+      "reference_s": [
+        26.266666666666666
+      ],
+      "target_s": 53.766667
+    }
+  },
+  {
+    "id": "Q24",
+    "stage3": {
+      "id": "Q24",
+      "status": "FOUND",
+      "video_id": "V3",
+      "time_s": 53.0,
+      "score": 0.2863643765449524
+    },
+    "final": {
+      "id": "Q24",
+      "status": "FOUND",
+      "video_id": "V3",
+      "time_s": 53.0,
+      "score": 0.2863643765449524
+    },
+    "evidence": {
+      "id": "Q24",
+      "support": 0.2630428522825241,
+      "method": "after",
+      "video_id": "V3",
+      "original_s": 53.0,
+      "target": "the dark-clothed person walking left across the open gym floor toward the drinks table",
+      "references": [
+        "someone in light blue at the drinks table"
+      ],
+      "reference_s": [
+        50.266666666666666
+      ],
+      "target_s": 53.0
+    }
+  }
+]
